@@ -1,0 +1,26 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  lint-and-validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: azure/setup-helm@v4
+      - run: helm lint charts/predator
+      - run: helm template predator charts/predator > /tmp/rendered.yaml
+      # Render with every toggle on so optional templates are validated too.
+      - run: >
+          helm template predator charts/predator
+          --set ingress.enabled=true
+          --set persistence.enabled=true
+          > /tmp/rendered-full.yaml
+      - name: Validate against Kubernetes 1.35 schemas
+        run: |
+          curl -sSL https://github.com/yannh/kubeconform/releases/latest/download/kubeconform-linux-amd64.tar.gz | tar xz
+          ./kubeconform -kubernetes-version 1.35.0 -strict -summary /tmp/rendered.yaml
+          ./kubeconform -kubernetes-version 1.35.0 -strict -summary /tmp/rendered-full.yaml

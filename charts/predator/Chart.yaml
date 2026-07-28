@@ -1,0 +1,19 @@
+apiVersion: v2
+name: predator
+description: Predator is an open-source distributed performance testing platform
+type: application
+version: 1.8.0
+appVersion: "1.8.0"
+icon: https://raw.githubusercontent.com/predator-oss/predator/main/docs/logo.png
+home: https://github.com/predator-oss/predator
+maintainers:
+  - name: enudler
+sources:
+  - https://github.com/predator-oss/predator
+keywords:
+  - performance
+  - node.js
+  - rest
+  - stress
+  - test
+  - load
