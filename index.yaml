@@ -2,6 +2,29 @@ apiVersion: v1
 entries:
   predator:
   - apiVersion: v2
+    appVersion: 1.8.3
+    created: "2026-07-29T08:45:36.793458108Z"
+    description: Predator is an open-source distributed performance testing platform
+    digest: 16d2aeca05db809597bda7afc96355d66a9278036f1250f28871fd0aecfd113a
+    home: https://github.com/predator-oss/predator
+    icon: https://raw.githubusercontent.com/predator-oss/predator/main/docs/logo.png
+    keywords:
+    - performance
+    - node.js
+    - rest
+    - stress
+    - test
+    - load
+    maintainers:
+    - name: enudler
+    name: predator
+    sources:
+    - https://github.com/predator-oss/predator
+    type: application
+    urls:
+    - https://github.com/predator-oss/helm-charts/releases/download/predator-1.8.6/predator-1.8.6.tgz
+    version: 1.8.6
+  - apiVersion: v2
     appVersion: 1.8.2
     created: "2026-07-29T08:01:35.327942134Z"
     description: Predator is an open-source distributed performance testing platform
@@ -24,4 +47,4 @@ entries:
     urls:
     - https://github.com/predator-oss/helm-charts/releases/download/predator-1.8.5/predator-1.8.5.tgz
     version: 1.8.5
-generated: "2026-07-29T08:01:35.327951521Z"
+generated: "2026-07-29T08:45:36.793466043Z"
