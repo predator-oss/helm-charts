@@ -2,8 +2,8 @@ apiVersion: v2
 name: predator
 description: Predator is an open-source distributed performance testing platform
 type: application
-version: 1.8.0
-appVersion: "1.8.0"
+version: 1.8.1
+appVersion: "1.8.1"
 icon: https://raw.githubusercontent.com/predator-oss/predator/main/docs/logo.png
 home: https://github.com/predator-oss/predator
 maintainers:
