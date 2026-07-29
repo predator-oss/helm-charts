@@ -57,7 +57,7 @@ kubernetesUrl: https://kubernetes.default.svc
 jobPlatform: KUBERNETES
 apiVersion: v1
 delayRunnerMs: 0
-runnerDockerImage: ghcr.io/predator-oss/predator-runner:1.8.0
+runnerDockerImage: ghcr.io/predator-oss/predator-runner:1.8.2
 runnerCpu: 1
 runnerMemory: 256
 intervalCleanupFinishedContainers: 0
